@@ -1,6 +1,8 @@
 Welcome to the Queit Wiki!
 
 <h1> Heroku
+* Hosted on a live link that never sleeps
+
 
 Features for the Site
   -Questions
