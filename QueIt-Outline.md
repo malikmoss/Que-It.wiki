@@ -1,4 +1,4 @@
-Welcome to the Group-Project-Repo wiki!
+Welcome to the Queit Wiki!
 
 Features for the Site
   -Questions
