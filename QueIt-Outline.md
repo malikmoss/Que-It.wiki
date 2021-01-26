@@ -1,6 +1,6 @@
 Welcome to the Queit Wiki!
 
-<h2> Heroku
+<h2> Heroku </h2>
 <ul> 
 <li>
 Hosted on a live link that never sleeps 
