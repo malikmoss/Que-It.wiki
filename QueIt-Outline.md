@@ -3,8 +3,7 @@ Welcome to the Queit Wiki!
 <h1> Heroku
 <ul> 
 <li>
-Hosted on a live link that never sleeps </li> </ul>
-
+Hosted on a live link that never sleeps 
 
 Features for the Site
   -Questions
