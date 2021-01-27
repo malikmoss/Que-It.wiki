@@ -18,15 +18,3 @@
   * Not yet -- maybe in a future story
 * Should logging in use session-based or use token-based authentication?
   * We will use token-based auth for now
-
-##Acceptance Criteria
-
-#Signup
-
-##Questions
-
-##Acceptance Criteria
-
-#Demo User
-
-#Logout
