@@ -55,7 +55,7 @@ QueÏt
 ### Question
 
 - Will the user enter a username and an email address to signup?
- - Yes
+  - Yes
 - Will we confirm their password during signup?
  - Yes
 - What routes should we use for signup?
