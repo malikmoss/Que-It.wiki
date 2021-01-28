@@ -162,24 +162,24 @@ can **convey my dislike for a que to all the other users**.
 
 ## Unvote
 
-As a *logged in user* I want to be able to *remove an upvote/downvote*
+As a **logged-in user**, I want to be able to **remove an upvote/downvote** so that I **can retract my opinion on a que.**
 
 ...Questions and Acceptance Criteria
 
-## See number of likes for a Chirp
+## See number of likes for a Que
 
 As a **logged-in user**, I want to **be able to see the number of likes for a
-single chirp**, so that I can **see how many other users liked this chirp**.
+single que**, so that I can **see how many other users liked this que**.
 
 ...Questions and Acceptance Criteria
 
 ## User Profile Page
 
-As a **logged-in user**, I want to **be able to see all the chirps that I
+As a **logged-in user**, I want to **be able to see all the que's that I
 created**, so that I can **browse through all my thoughts I shared with the
-other users on Bluebird**.
+other users on QueIt**.
 
-As a **logged-in user**, I want to **be able to see all the chirps for a single
+As a **logged-in user**, I want to **be able to see all the que's for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
