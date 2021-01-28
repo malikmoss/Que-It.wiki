@@ -5,7 +5,7 @@
 * Will the user enter a username or an email address to login?
   * User will login via email and password
 * What routes should we use for login?
-  * User will login via /login route
+  * User will login via /account route
 * Where should the user be redirected after login?
   * User will be redirected to the / homepage
 * Will we allow OAuth authentication via a third party?
@@ -15,14 +15,14 @@
 * What happens if the user enters the wrong password?
   * Display the message Invalid Login :( please try again.
 * Should this story include allowing a user to reset their password?
-  * Not yet -- maybe in a future story
+  * Yes -- similar to setting a password in the first place, will work on exact implementation later.
 * Should logging in use session-based or use token-based authentication?
   * We will use token-based auth for now
 
 ### Acceptance Criteria
 
 1. **Given** that I'm a logged-out user and
-   - **When** I'm on the `/login` route
+   - **When** I'm on the `/account` route
    - **Then** there will be a login form with an email and password field and a
      "Login" button to submit the form.
 2. **When** I try to fill out the form with an invalid email and password
@@ -41,27 +41,42 @@
    - **Then** I will still be logged in
 6. **Given** that I am a logged-out user
    - **When** I try to navigate to the homepage at the `/` route
-   - **Then** I will be redirected to the `/login` route
+   - **Then** I will be redirected to the `/account` route
 
 ## Signup
 
 As an **unauthorized user**, I want to **be able to sign up for the website
-via a signup form**, so that I can **access Bluebird**.
+via a signup form**, so that I can **access QueIt**.
 
-### Questions
+QueIt
+QueÎt
+QueÏt
+
+### Question
 
 - Will the user enter a username and an email address to signup?
+ - Yes
 - Will we confirm their password during signup?
+ - Yes
 - What routes should we use for signup?
+ - Create a main login route ('/login)
+ - Add a signup form to this page 
+ - Require the user to have all fields filled in adequately for the signup form before activating the submit button
+ - If all fields are not filled out, disable the submit button
+ - If login credentials match or signup is successful, redirect to homepage ('/')
 - Where should the user be redirected after signup?
+ - The homepage ('/' route)
 - Will we allow OAuth authentication via a third party?
+ - Not yet, maybe later
 - What happens if the user with the username or email already exists?
+ - Add error message indicating the account already exists
 - What happens if the user enters the wrong password confirmation?
+ - Add error message indicating invalid credentials
 
 ### Acceptance Criteria
 
 1. **Given** that I'm a user who has not signed up yet and
-   - **When** I'm on the `/signup` route
+   - **When** I'm on the `/account` route
    - **Then** there will be a signup form with an email, username, and password
      field and a "Sign Up" button to submit the form.
 2. **When** I try to fill out the form with an email or username that already
