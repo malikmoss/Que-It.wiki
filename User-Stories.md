@@ -46,11 +46,7 @@
 ## Signup
 
 As an **unauthorized user**, I want to **be able to sign up for the website
-via a signup form**, so that I can **access QueIt**.
-
-QueIt
-QueÎt
-QueÏt
+via a signup form**, so that I can **access QueÏt**.
 
 ### Question
 
@@ -96,9 +92,9 @@ QueÏt
 
 ## Demo User
 
-As a **first-time user who just wants to demo QueIt**, I want to **be able to
+As a **first-time user who just wants to demo QueÏt**, I want to **be able to
 try out the site with a demo user login via a single button click on the login
-and signup form**, so that I can **access QueIt without having to go through
+and signup form**, so that I can **access QueÏt without having to go through
 the trouble of creating a new account**.
 
 ...Questions and Acceptance Criteria
@@ -111,10 +107,10 @@ on this device**.
 
 ...Questions and Acceptance Criteria
 
-## See all the Que's
+## See all the Ques
 
-As a **logged-in user**, I want to **see all the que's that users have made
-in QueIt as a list on the homepage**, so that I can **see what are on other
+As a **logged-in user**, I want to **see all the ques that users have made
+in QueÏt as a list on the homepage**, so that I can **see what are on other
 users' minds**.
 
 ...Questions and Acceptance Criteria
@@ -128,11 +124,11 @@ homepage**, so that I can **tell others my current thoughts**.
 
 ## Edit a Que
 
-As a **logged-in user**, I want to **be able to edit my own que's that I created
+As a **logged-in user**, I want to **be able to edit my own ques that I created
 and show others that I edited it**, so that I can **better convey my thoughts
 and let others know that my thoughts may have changed**.
 
-As a **logged-in user**, I want to **see if que's that other users made have
+As a **logged-in user**, I want to **see if ques that other users made have
 been edited**, so that I can **see if there was a difference in their original
 que**.
 
@@ -142,7 +138,7 @@ que**.
 
 As a **logged-in user**, I want to **be able to delete my own que**, so that I
 can **retract my thoughts from the rest of the users so none of the users in
-QueIt can see it anymore, including myself**.
+QueÏt can see it anymore, including myself**.
 
 ...Questions and Acceptance Criteria
 
@@ -175,11 +171,11 @@ single que**, so that I can **see how many other users liked this que**.
 
 ## User Profile Page
 
-As a **logged-in user**, I want to **be able to see all the que's that I
+As a **logged-in user**, I want to **be able to see all the ques that I
 created**, so that I can **browse through all my thoughts I shared with the
-other users on QueIt**.
+other users on QueÏt**.
 
-As a **logged-in user**, I want to **be able to see all the que's for a single
+As a **logged-in user**, I want to **be able to see all the ques for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
