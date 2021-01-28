@@ -57,21 +57,21 @@ QueÏt
 - Will the user enter a username and an email address to signup?
   - Yes
 - Will we confirm their password during signup?
- - Yes
+  - Yes
 - What routes should we use for signup?
- - Create a main login route ('/login)
- - Add a signup form to this page 
- - Require the user to have all fields filled in adequately for the signup form before activating the submit button
- - If all fields are not filled out, disable the submit button
- - If login credentials match or signup is successful, redirect to homepage ('/')
+  - Create a main login route ('/login)
+  - Add a signup form to this page 
+  - Require the user to have all fields filled in adequately for the signup form before activating the submit button
+  - If all fields are not filled out, disable the submit button
+  - If login credentials match or signup is successful, redirect to homepage ('/')
 - Where should the user be redirected after signup?
- - The homepage ('/' route)
+  - The homepage ('/' route)
 - Will we allow OAuth authentication via a third party?
- - Not yet, maybe later
+  - Not yet, maybe later
 - What happens if the user with the username or email already exists?
- - Add error message indicating the account already exists
+  - Add error message indicating the account already exists
 - What happens if the user enters the wrong password confirmation?
- - Add error message indicating invalid credentials
+  - Add error message indicating invalid credentials
 
 ### Acceptance Criteria
 
