@@ -14,10 +14,10 @@
 6. ## Topics and Tags
     - Users are able to select topics they are interested in. Would include genres of music, different artists, albums, etc.
 
-7. ## Bonus: Upvotes, order questions by popularity
+7. ## *Bonus*: Upvotes, order questions by popularity
 
     - Users are able to upvote questions as well as certain responses
     - The like count is displayed for each upvote
-8. ## Bonus: Replies to comments
+8. ## *Bonus*: Replies to comments
     - Users are able to respond to individual comments and start a "thread" of sorts
     - Authentication process will be required
