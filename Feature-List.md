@@ -1,4 +1,4 @@
-*MVP Feature List*
+**MVP Feature List**
 
 ## 1. Heroku
 - Hosted on a live link that never sleeps
