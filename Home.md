@@ -1,4 +1,4 @@
-# Welcome to the QueÏt wiki!
+## Welcome to the QueÏt wiki!
 
 This example will be based off of [Quora]
 
