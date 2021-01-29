@@ -142,14 +142,14 @@ QueÏt can see it anymore, including myself**.
 
 ...Questions and Acceptance Criteria
 
-## Upvote a Que
+## Upvote a Que (rajaab)
 
 As a **logged-in user**, I want to **be able to upvote a que**, so that I
 can **convey my appreciation for a que to all other users**.
 
 ...Questions and Acceptance Criteria
 
-## Downvote a Que
+## Downvote a Que (rajaab)
 
 As a **logged-in user**, I want to **be able to downvote a que**, so that I
 can **convey my dislike for a que to all the other users**.
