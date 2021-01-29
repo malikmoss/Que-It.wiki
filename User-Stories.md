@@ -52,7 +52,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 As an **unauthorized user**, I want to **be able to sign up for the website
 via a signup form**, so that I can **access QueÏt**.
 
-### Question
+### Questions
 
 - Will the user enter a username and an email address to signup?
   - Yes
@@ -103,7 +103,7 @@ try out the site with a demo user login via a single button click on the login
 and signup form**, so that I can **access QueÏt without having to go through
 the trouble of creating a new account**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -114,7 +114,7 @@ As a **logged-in user**, I want to **logout via a button on the navigation
 bar**, so that I can **hide my account information to the rest of the users
 on this device**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -125,7 +125,7 @@ As a **logged-in user**, I want to **see all the ques that users have made
 in QueÏt as a list on the homepage**, so that I can **see what are on other
 users' minds**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -134,7 +134,7 @@ users' minds**.
 
 As a **logged-in user**, I want to **create a que via a form at the top of the
 homepage**, so that I can **tell others my current thoughts**.
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -149,7 +149,7 @@ As a **logged-in user**, I want to **see if ques that other users made have
 been edited**, so that I can **see if there was a difference in their original
 que**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -160,7 +160,7 @@ As a **logged-in user**, I want to **be able to delete my own que**, so that I
 can **retract my thoughts from the rest of the users so none of the users in
 QueÏt can see it anymore, including myself**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -170,7 +170,7 @@ QueÏt can see it anymore, including myself**.
 As a **logged-in user**, I want to **be able to upvote a que**, so that I
 can **convey my appreciation for a que to all other users**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -180,7 +180,7 @@ can **convey my appreciation for a que to all other users**.
 As a **logged-in user**, I want to **be able to downvote a que**, so that I
 can **convey my dislike for a que to all the other users**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -189,7 +189,7 @@ can **convey my dislike for a que to all the other users**.
 
 As a **logged-in user**, I want to be able to **remove an upvote/downvote** so that I **can retract my opinion on a que.**
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -199,7 +199,7 @@ As a **logged-in user**, I want to be able to **remove an upvote/downvote** so t
 As a **logged-in user**, I want to **be able to see the number of likes for a
 single que**, so that I can **see how many other users liked this que**.
 
-### Question
+### Questions
 ### Acceptance Criteria
 
 ---
@@ -214,5 +214,5 @@ As a **logged-in user**, I want to **be able to see all the ques for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
-### Question
+### Questions
 ### Acceptance Criteria
