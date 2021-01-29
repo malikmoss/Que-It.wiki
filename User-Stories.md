@@ -1,38 +1,40 @@
 # Login
-* As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+- As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 ## Questions
-* Will the user enter a username or an email address to login?
-  * User will login via email and password
-* What routes should we use for login?
-  * User will login via /account route
-* Where should the user be redirected after login?
-  * User will be redirected to the / homepage
-* Will we allow OAuth authentication via a third party?
-  * Not yet -- maybe in a future story
-* What happens if the user doesn't exist yet?
-  * Display the message Invalid Login :( please try again.
-* What happens if the user enters the wrong password?
-  * Display the message Invalid Login :( please try again.
-* Should this story include allowing a user to reset their password?
-  * Yes -- similar to setting a password in the first place, will work on exact implementation later.
-* Should logging in use session-based or use token-based authentication?
-  * We will use token-based auth for now
+- Will the user enter a username or an email address to login?
+  - User will login via email and password
+- What routes should we use for login?
+  - User will login via `/account` route
+- Where should the user be redirected after login?
+  - User will be redirected to the `/` homepage
+- Will we allow OAuth authentication via a third party?
+  - Not yet -- maybe in a future story
+- What happens if the user doesn't exist yet?
+  - Display the message
+    > <span style="color: red">Invalid Login :( please try again.</span>
+- What happens if the user enters the wrong password?
+  - Display the message
+    > <span style="color: red">Invalid Login :( please try again.</span>
+- Should this story include allowing a user to reset their password?
+  - Yes -- similar to setting a password in the first place, will work on exact implementation later.
+- Should logging in use session-based or use token-based authentication?
+  - We will use token-based auth for now
 
 ### Acceptance Criteria
 
 1. **Given** that I'm a logged-out user and
    - **When** I'm on the `/account` route
    - **Then** there will be a login form with an email and password field and a
-     "Login" button to submit the form.
+     <button>Login</button> button to submit the form.
 2. **When** I try to fill out the form with an invalid email and password
    combination and press Enter or press the "Login" button
    - **Then** at the top of the form, I will see a red message
-     `Invalid Login :( please try again.`
+       > <span style="color: red">Invalid Login :( please try again.</span>
 3. **When** I try to fill out the form with an email that doesn't exist in the
    system and press Enter or press the "Login" button
    - **Then** at the top of the form, I will see a red message
-     `Invalid Login :( please try again.`
+     > <span style="color: red">Invalid Login :( please try again.</span>
 4. **When** I try to fill out the form with a valid email and password and press
    press Enter or press the "Login" button
    - **Then** I will be redirected to the homepage at the `/` route.
@@ -55,13 +57,13 @@ via a signup form**, so that I can **access QueÏt**.
 - Will we confirm their password during signup?
   - Yes
 - What routes should we use for signup?
-  - Create a main login route ('/login)
-  - Add a signup form to this page 
+  - Create a main login route `/login`
+  - Add a signup form to this page
   - Require the user to have all fields filled in adequately for the signup form before activating the submit button
   - If all fields are not filled out, disable the submit button
-  - If login credentials match or signup is successful, redirect to homepage ('/')
+  - If login credentials match or signup is successful, redirect to homepage `/`
 - Where should the user be redirected after signup?
-  - The homepage ('/' route)
+  - The homepage `/` route
 - Will we allow OAuth authentication via a third party?
   - Not yet, maybe later
 - What happens if the user with the username or email already exists?
