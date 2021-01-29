@@ -1,7 +1,7 @@
 ## Login
-- As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
+As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
-## Questions
+### Questions
 - Will the user enter a username or an email address to login?
   - User will login via email and password
 - What routes should we use for login?
@@ -12,7 +12,6 @@
   - Not yet -- maybe in a future story
 - What happens if the user doesn't exist yet?
   - Display the message <br>
-
     > Invalid Login :frowning: please try again.
 - What happens if the user enters the wrong password?
   - Display the message <br>
@@ -45,6 +44,8 @@
 6. **Given** that I am a logged-out user
    - **When** I try to navigate to the homepage at the `/` route
    - **Then** I will be redirected to the `/account` route
+
+---
 
 ## Signup
 
@@ -93,6 +94,8 @@ via a signup form**, so that I can **access QueÏt**.
    - **When** I refresh the homepage at the `/` route
    - **Then** I will still be logged in
 
+---
+
 ## Demo User
 
 As a **first-time user who just wants to demo QueÏt**, I want to **be able to
@@ -100,7 +103,10 @@ try out the site with a demo user login via a single button click on the login
 and signup form**, so that I can **access QueÏt without having to go through
 the trouble of creating a new account**.
 
-...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
+
+---
 
 ## Logout
 
@@ -108,7 +114,10 @@ As a **logged-in user**, I want to **logout via a button on the navigation
 bar**, so that I can **hide my account information to the rest of the users
 on this device**.
 
-...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
+
+---
 
 ## See all the Ques
 
@@ -116,14 +125,19 @@ As a **logged-in user**, I want to **see all the ques that users have made
 in QueÏt as a list on the homepage**, so that I can **see what are on other
 users' minds**.
 
-...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
+
+---
 
 ## Create a Que
 
 As a **logged-in user**, I want to **create a que via a form at the top of the
 homepage**, so that I can **tell others my current thoughts**.
+### Question
+### Acceptance Criteria
 
-...Questions and Acceptance Criteria
+---
 
 ## Edit a Que
 
@@ -135,44 +149,62 @@ As a **logged-in user**, I want to **see if ques that other users made have
 been edited**, so that I can **see if there was a difference in their original
 que**.
 
-...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
 
-## Delete a Que
+---
+
+## Delete a Que (Rajaab)
 
 As a **logged-in user**, I want to **be able to delete my own que**, so that I
 can **retract my thoughts from the rest of the users so none of the users in
 QueÏt can see it anymore, including myself**.
 
-...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
 
-## Upvote a Que (rajaab)
+---
+
+## Upvote a Que (Rajaab)
 
 As a **logged-in user**, I want to **be able to upvote a que**, so that I
 can **convey my appreciation for a que to all other users**.
 
-...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
 
-## Downvote a Que (rajaab)
+---
+
+## Downvote a Que (Malik)
 
 As a **logged-in user**, I want to **be able to downvote a que**, so that I
 can **convey my dislike for a que to all the other users**.
 
-Malik...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
 
-## Unvote
+---
+
+## Unvote (Malik)
 
 As a **logged-in user**, I want to be able to **remove an upvote/downvote** so that I **can retract my opinion on a que.**
 
-Malik...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
 
-## See number of likes for a Que
+---
+
+## See number of likes for a Que (Bryan)
 
 As a **logged-in user**, I want to **be able to see the number of likes for a
 single que**, so that I can **see how many other users liked this que**.
 
-Bryan ...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
 
-## User Profile Page
+---
+
+## User Profile Page (Bryan)
 
 As a **logged-in user**, I want to **be able to see all the ques that I
 created**, so that I can **browse through all my thoughts I shared with the
@@ -182,4 +214,5 @@ As a **logged-in user**, I want to **be able to see all the ques for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
-Bryan ...Questions and Acceptance Criteria
+### Question
+### Acceptance Criteria
