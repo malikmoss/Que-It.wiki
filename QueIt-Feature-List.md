@@ -1,4 +1,4 @@
-Welcome to the Queit Wiki!
+MVP Feature List
 
 <h2> 1. Heroku </h2>
 <ul> 
