@@ -81,11 +81,11 @@ via a signup form**, so that I can **access QueÏt**.
 2. **When** I try to fill out the form with an email or username that already
    exists with a valid password and press Enter or press the "Sign Up" button
    - **Then** at the top of the form, I will see a red message <br>
-     > `User with that email or username already exists.`
+     > User with that email or username already exists.
 3. **When** I try to fill out the form with a password shorter than 6 characters
    and press Enter or press the "Sign Up" button
    - **Then** at the top of the form, I will see a red message <br>
-     > `Password must be at least 6 characters long.`
+     > Password must be at least 6 characters long.
 3. **When** I try to fill out the form with a valid email, username, and
    password and press Enter or press the "Sign Up" button
    - **Then** I will be redirected to the homepage at the `/` route.
