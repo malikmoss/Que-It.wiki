@@ -9,5 +9,5 @@ List of features needed for the minimum viable product, MVP
 List of user stories for each feature and their respective acceptance criteria
 
 [Quora]: https://quora.com/
-[Feature List]:  ./QueIt-Feature-List.md
-[User Stories]: ./User-Stories.md
+[Feature List]:  ./QueIt-Feature-List
+[User Stories]: ./User-Stories
