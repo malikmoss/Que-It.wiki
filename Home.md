@@ -1,6 +1,6 @@
 ## Welcome to the QueÏt wiki!
 
-This example will be based off of [Quora]
+This example will be based off of [Quora].
 
 ## [Feature List]
 List of features needed for the minimum viable product, MVP
