@@ -194,9 +194,9 @@ As a **logged-in user**, I want to be able to **remove an upvote/downvote** so t
 
 ---
 
-## See number of likes for a Que (Bryan)
+## See number of upvotes for a Que (Bryan)
 
-As a **logged-in user**, I want to **be able to see the number of likes for a
+As a **logged-in user**, I want to **be able to see the number of upvotes for a
 single que**, so that I can **see how many other users liked this que**.
 
 ### Questions
