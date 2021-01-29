@@ -119,7 +119,7 @@ on this device**.
 
 ---
 
-## See all the Ques
+## See all the Que's
 
 As a **logged-in user**, I want to **see all the ques that users have made
 in QueÏt as a list on the homepage**, so that I can **see what are on other
