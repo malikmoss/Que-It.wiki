@@ -119,7 +119,7 @@ on this device**.
 
 ---
 
-## See all the Que's
+## See all the Que's (Chou)
 
 As a **logged-in user**, I want to **see all the ques that users have made
 in QueÏt as a list on the homepage**, so that I can **see what are on other
@@ -130,7 +130,7 @@ users' minds**.
 
 ---
 
-## Create a Que
+## Create a Que (Chou)
 
 As a **logged-in user**, I want to **create a que via a form at the top of the
 homepage**, so that I can **tell others my current thoughts**.
@@ -139,7 +139,7 @@ homepage**, so that I can **tell others my current thoughts**.
 
 ---
 
-## Edit a Que
+## Edit a Que (Chou)
 
 As a **logged-in user**, I want to **be able to edit my own ques that I created
 and show others that I edited it**, so that I can **better convey my thoughts
