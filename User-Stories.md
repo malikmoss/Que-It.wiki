@@ -149,7 +149,7 @@ can **convey my appreciation for a que to all other users**.
 
 ...Questions and Acceptance Criteria
 
-## Downvote a Chirp
+## Downvote a Que
 
 As a **logged-in user**, I want to **be able to downvote a que**, so that I
 can **convey my dislike for a que to all the other users**.
