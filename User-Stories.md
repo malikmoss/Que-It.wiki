@@ -167,7 +167,7 @@ As a **logged-in user**, I want to be able to **remove an upvote/downvote** so t
 As a **logged-in user**, I want to **be able to see the number of likes for a
 single que**, so that I can **see how many other users liked this que**.
 
-...Questions and Acceptance Criteria
+Bryan ...Questions and Acceptance Criteria
 
 ## User Profile Page
 
@@ -179,4 +179,4 @@ As a **logged-in user**, I want to **be able to see all the ques for a single
 user other than myself**, so that I can **browse through all the thoughts for
 the user that I'm interested in knowing more about at the moment**.
 
-...Questions and Acceptance Criteria
+Bryan ...Questions and Acceptance Criteria
