@@ -154,13 +154,13 @@ can **convey my appreciation for a que to all other users**.
 As a **logged-in user**, I want to **be able to downvote a que**, so that I
 can **convey my dislike for a que to all the other users**.
 
-...Questions and Acceptance Criteria
+Malik...Questions and Acceptance Criteria
 
 ## Unvote
 
 As a **logged-in user**, I want to be able to **remove an upvote/downvote** so that I **can retract my opinion on a que.**
 
-...Questions and Acceptance Criteria
+Malik...Questions and Acceptance Criteria
 
 ## See number of likes for a Que
 
