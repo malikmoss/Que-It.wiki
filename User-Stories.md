@@ -1,4 +1,4 @@
-# Login
+b# Login
 - As an unauthorized user, I want to be able to login to the website via a form, so that I can access my private information.
 
 ## Questions
@@ -11,11 +11,11 @@
 - Will we allow OAuth authentication via a third party?
   - Not yet -- maybe in a future story
 - What happens if the user doesn't exist yet?
-  - Display the message
-    > <span style="color: red">Invalid Login :frowning: please try again.</span>
+  - Display the message <br>
+    <span style="color: red">Invalid Login :frowning: please try again.</span>
 - What happens if the user enters the wrong password?
-  - Display the message
-    > <span style="color: red">Invalid Login :frowning: please try again.</span>
+  - Display the message <br>
+    <span style="color: red">Invalid Login :frowning: please try again.</span>
 - Should this story include allowing a user to reset their password?
   - Yes -- similar to setting a password in the first place, will work on exact implementation later.
 - Should logging in use session-based or use token-based authentication?
@@ -29,12 +29,12 @@
      <button>Login</button> button to submit the form.
 2. **When** I try to fill out the form with an invalid email and password
    combination and press Enter or press the "Login" button
-   - **Then** at the top of the form, I will see a red message
-       > <span style="color: red">Invalid Login :frowning: please try again.</span>
+   - **Then** at the top of the form, I will see a red message <br>
+       <span style="color: red">Invalid Login :frowning: please try again.</span>
 3. **When** I try to fill out the form with an email that doesn't exist in the
    system and press Enter or press the "Login" button
-   - **Then** at the top of the form, I will see a red message
-     > <span style="color: red">Invalid Login :frowning: please try again.</span>
+   - **Then** at the top of the form, I will see a red message <br>
+    <span style="color: red">Invalid Login :frowning: please try again.</span>
 4. **When** I try to fill out the form with a valid email and password and press
    press Enter or press the "Login" button
    - **Then** I will be redirected to the homepage at the `/` route.
