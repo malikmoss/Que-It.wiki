@@ -22,7 +22,7 @@
 
 ## 7. *Bonus*: Upvotes, order questions by popularity
 - Users are able to upvote questions as well as certain responses
-- The like count is displayed for each upvote
+- The upvote count is displayed for each upvote
 
 ## 8. *Bonus*: Replies to comments
 - Users are able to respond to individual comments and start a "thread" of sorts
