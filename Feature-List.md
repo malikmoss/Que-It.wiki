@@ -12,7 +12,7 @@
 - Users can view a list of questions on the homepage
 
 ## 4. Responding/Commenting on Que's
-- Users are able to responds to others' questions
+- Users are able to respond to others' questions
 
 ## 5. Search Que's
 - Users are able to utilize a search bar to search for specific keywords or topics
