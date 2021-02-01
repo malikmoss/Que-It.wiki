@@ -174,6 +174,7 @@ QueÏt can see it anymore, including myself**.
 - Will all users have access to this?
 - Where will the user access the “delete a que” feature from?
 - What route will we use
+- Where does the user redirect to after deleting a que
 
 ### Acceptance Criteria
 
