@@ -171,6 +171,10 @@ can **retract my thoughts from the rest of the users so none of the users in
 QueÏt can see it anymore, including myself**.
 
 ### Questions
+- Will all users have access to this?
+- Where will the user access the “delete a que” feature from?
+- What route will we use
+
 ### Acceptance Criteria
 
 ---
@@ -181,6 +185,10 @@ As a **logged-in user**, I want to **be able to upvote a que**, so that I
 can **convey my appreciation for a que to all other users**.
 
 ### Questions
+- Do all users have access to this feature?
+- Will the downvote count be displayed on the page?
+- Will downvoting be an asynchronous feature?
+- Will demo users have access to this feature?
 ### Acceptance Criteria
 
 ---
@@ -188,7 +196,7 @@ can **convey my appreciation for a que to all other users**.
 As a **logged-in user**, I want to **be able to downvote a que**, so that I
 can **convey my dislike for a que to all the other users**.
 ### Questions
-- Do all all users have access to this feature?
+- Do all users have access to this feature?
 - Will the downvote count be displayed on the page?
 - Will downvoting be an asynchronous feature?
 - Will demo users have access to this feature?
