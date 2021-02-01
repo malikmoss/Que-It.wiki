@@ -15,7 +15,7 @@
 - unique index on `email`
 - Sequelize `hasMany` `Questions` association
 - Sequelize `hasMany` `Votes` association
-- Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association :warning:
+- Sequelize `belongsToMany` `Questions` through `Likes` as `LikedChirps` association :warning:
 
 ## `Questions`
 
@@ -48,7 +48,7 @@
 - `questionId` references `Questions` table
 - unique index on `[questionId, userId]` :warning:
 - Sequelize `belongsTo` `Users` association :warning:
-- Sequelize `belongsTo` `Chirps` association :warning:
+- Sequelize `belongsTo` `Questions` association :warning:
 
 > unique index on `[userId, questionId]` will only not allow a chirp to be liked by
 > the same user more than once.
@@ -70,4 +70,4 @@
 - `questionId` references `Questions` table
 - unique index on `[chirpId, userId]` :warning:
 - Sequelize `belongsTo` `Users` association :warning:
-- Sequelize `belongsTo` `Chirps` association :warning:
+- Sequelize `belongsTo` `Questions` association :warning:
