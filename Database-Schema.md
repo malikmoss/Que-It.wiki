@@ -15,7 +15,7 @@
 - unique index on `email`
 - Sequelize `hasMany` `Questions` association
 - Sequelize `hasMany` `Votes` association
-- Sequelize `belongsToMany` `Questions` through `Likes` as `LikedChirps` association :warning:
+- Sequelize `belongsToMany` `Questions` through `Likes` as `LikedQuestions` association :warning:
 
 ## `Questions`
 
