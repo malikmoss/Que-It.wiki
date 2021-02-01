@@ -1,6 +1,6 @@
 ## Welcome to the QueÏt wiki!
 
-This example will be based off of [Quora].
+This is an example based off of [Quora].
 
 ## [Database Schema]
 
