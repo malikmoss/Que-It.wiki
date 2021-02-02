@@ -179,10 +179,11 @@ QueÏt can see it anymore, including myself**.
 ### Acceptance Criteria
 
 GIVEN the user is currently on the page of a queue that they own
-* WHEN the user clicks the button to delete that que
-* THEN they will be redirected to DELETE ROUTE where they will be asked to confirm the deletion of their que
-When the user’s que is successfully deleted
-* THEN they will be redirected to homepage (‘/‘)
+* WHEN the user clicks the button to delete that queue
+  - * THEN they will be redirected to DELETE ROUTE where they will be asked to confirm the deletion of their queue
+
+* WHEN the user’s que is successfully deleted
+  - * THEN they will be redirected to homepage (‘/‘)
 
 ---
 
