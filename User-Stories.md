@@ -178,16 +178,6 @@ QueÏt can see it anymore, including myself**.
 
 ### Acceptance Criteria
 
-1. Given I am a logged-in user
-    * When I click the downvote button
-    * Then my vote will be added to the downvote count
-2. When I click the downvote button
-    * Then the count will be updated without the page reloading
-3. When I remove my downvote
-    * Then the count will be updated reflecting the removed vote without the page reloading
-4. Given I am a demo user
-    * When I click the upvote button
-    * Then I will receive a notification/be redirected to account set up page
 
 ---
 
@@ -201,8 +191,18 @@ can **convey my appreciation for a que to all other users**.
 - Will the downvote count be displayed on the page?
 - Will downvoting be an asynchronous feature?
 - Will demo users have access to this feature?
-### Acceptance Criteria
 
+### Acceptance Criteria
+1. Given I am a logged-in user
+    * When I click the downvote button
+    * Then my vote will be added to the downvote count
+2. When I click the downvote button
+    * Then the count will be updated without the page reloading
+3. When I remove my downvote
+    * Then the count will be updated reflecting the removed vote without the page reloading
+4. Given I am a demo user
+    * When I click the upvote button
+    * Then I will receive a notification/be redirected to account set up page
 
 ---
 ## Downvote a Que
