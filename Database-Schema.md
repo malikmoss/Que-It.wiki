@@ -63,6 +63,7 @@
 | `id`              | integer   | not null, primary key          |
 | `questionId`      | integer   | not null, indexed, foreign key |
 | `authorId`        | integer   | not null, indexed, foreign key |
+| `body`            | text      | not null                       |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
