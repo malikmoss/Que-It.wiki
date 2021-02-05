@@ -72,3 +72,20 @@
 - unique index on `[chirpId, userId]` :warning:
 - Sequelize `belongsTo` `Users` association :warning:
 - Sequelize `belongsTo` `Questions` association :warning:
+
+
+## `Comments`
+
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `answerId`        | integer   | not null, indexed, foreign key |
+| `authorId`        | integer   | not null, indexed, foreign key |
+| `body`            | string    | not null                       |
+| `createdAt`       | datetime  | not null                       |
+| `updatedAt`       | datetime  | not null                       |
+
+- `answerId` references `Answers` table
+- `authorId` references `Users` table
+- Sequelize `belongsTo` `Users` table
+- Sequelize `belongsTo` `Answers` table
