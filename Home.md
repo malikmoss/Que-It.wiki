@@ -18,7 +18,7 @@ Routes that return an HTML page that the user can interact with
 List of user stories for each feature and their respective acceptance criteria
 
 [Database Schema]: ./Database-Schema
-[Quora]: https://quora.com/
+[Quora]: https://airbnb.com/
 [Feature List]:  ./Feature-List
 [User Stories]: ./User-Stories
 [Frontend Routes]: ./Frontend-Routes
